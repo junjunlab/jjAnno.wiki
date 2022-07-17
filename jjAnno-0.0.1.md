@@ -575,6 +575,8 @@ annoSegment(object = p,
                            ends = 'last'))
 ```
 
+![image](https://user-images.githubusercontent.com/64965509/179401256-df432196-8ef1-4c76-afe4-5a169d37d7b4.png)
+
 **Add text label**:
 
 ```R
