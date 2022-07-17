@@ -4,6 +4,12 @@ In fact, adding multiple different annotations (**text, segment, rect, points, i
 
 Here I provide a package **jjAnno** that you can add different annotaions including **point**, **text**, **rect**, **segemnt**, **image** beside or inside the plot. This will be **save your much time and cost** to make a complex figure.
 
+---
+
+> The following figures show the different annotations:
+
+![](https://files.mdnice.com/user/15573/f35d6e50-59a8-4fb3-a5c9-de04b361c274.png)
+
 ## Installation
 
 ```R
