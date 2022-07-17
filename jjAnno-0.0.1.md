@@ -13,6 +13,14 @@ devtools::install_github("junjunlab/jjAnno")
 library(jjAnno)
 ```
 
+**note:**
+
+> You should **turn off the clip** for your plot
+
+```R
+coord_cartesian(clip = 'off')
+```
+
 ## useMyCol
 
 This function provides **ArchR** package's colors to plot.
