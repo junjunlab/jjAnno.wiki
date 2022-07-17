@@ -415,7 +415,7 @@ annoRect(object = pgo,
 
 ![](https://files.mdnice.com/user/15573/a1969c65-e662-4a59-b63b-e7672a5efb5a.png)
 
-Supply own coordinates to add`(2 rects)`:
+Supply own coordinates to add`(3 rects)`:
 
 ```R
 # annotate mannually
